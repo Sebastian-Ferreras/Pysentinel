@@ -1,0 +1,10 @@
+# Archivos de Python y sistema
+__pycache__/
+*.pyc
+.DS_Store
+
+# Carpetas de datos y logs que no queremos compartir
+logs/
+reports/
+.vscode/
+.idea/
